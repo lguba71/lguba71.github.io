@@ -50,12 +50,12 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
-      # Temporarily disabled while the Hungarian category/tag structure is being stabilized.
-      # Re-enable htmlproofer after the Hungarian /hu/kategoriak/ and /hu/cimkek/ paths are final.
-      # - name: Test site
-      #   run: |
-      #     bundle exec htmlproofer _site \
-      #       --disable-external
+      # P1-02/A: Diagnostic HTML and link validation
+      - name: Test site
+        continue-on-error: true
+        run: |
+          bundle exec htmlproofer _site \
+            --disable-external
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
