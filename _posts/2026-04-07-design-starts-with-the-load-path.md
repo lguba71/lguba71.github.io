@@ -2,6 +2,9 @@
 title: Design Starts with the Load Path
 date: 2026-04-07 10:00:00 +0200
 tags: [machine-design, reliability, manufacturing]
+permalink: /notes/design-starts-with-the-load-path/
+comments: false
+toc: false
 ---
 
 Many mechanical problems start before material selection.
