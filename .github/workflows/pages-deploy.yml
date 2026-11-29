@@ -50,9 +50,8 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
-      # P1-02/A: Diagnostic HTML and link validation
+      # Validate generated HTML and internal links before deployment.
       - name: Test site
-        continue-on-error: true
         run: |
           bundle exec htmlproofer _site \
             --disable-external
