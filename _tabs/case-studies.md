@@ -116,7 +116,7 @@ The engineering value of the design was therefore not only the CAD model itself,
 
 The following images show selected visual examples from the rotary table assembly machine project. Sensitive product-specific and customer-specific details are intentionally not described.
 
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
 
   <figure style="margin: 0;">
     <a href="/assets/img/projects/industrial-automation/rotary-table-overview-cad.png" target="_blank">
@@ -221,7 +221,7 @@ A well-integrated inspection module can improve process reliability by detecting
 
 The following images show selected visual examples from the vision inspection module project. Sensitive product-specific and customer-specific details are intentionally not described.
 
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
 
   <figure style="margin: 0;">
     <a href="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.jpg" target="_blank">
