@@ -23,12 +23,4 @@ sitemap: false
   </url>
   {% endfor %}
 
-  {% if site.notes %}
-    {% for note in site.notes %}
-  <url>
-    <loc>{{ note.url | absolute_url | xml_escape }}</loc>
-    {% if note.date %}<lastmod>{{ note.date | date_to_xmlschema }}</lastmod>{% endif %}
-  </url>
-    {% endfor %}
-  {% endif %}
 </urlset>

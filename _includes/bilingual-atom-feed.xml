@@ -2,7 +2,7 @@
 {%- if page.feed_language == 'hu' -%}
   {%- assign candidates = site.pages | where: 'lang', 'hu' | where: 'layout', 'post' | where_exp: 'item', "item.url contains '/hu/jegyzetek/'" -%}
 {%- else -%}
-  {%- assign candidates = site.posts | concat: site.notes -%}
+  {%- assign candidates = site.posts -%}
 {%- endif -%}
 {%- assign now_epoch = site.time | date: '%s' | plus: 0 -%}
 {%- for item in candidates -%}
