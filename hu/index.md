@@ -32,9 +32,6 @@ permalink: /hu/
       Kapcsolat
     </a>
 
-    <a href="/" style="display: inline-flex; align-items: center; justify-content: center; min-width: 150px; padding: 0.7rem 1.05rem; border-radius: 8px; background: #ffffff; color: #23425F; border: 1px solid #D8E4EA; text-decoration: none; font-weight: 500;">
-      English
-    </a>
   </p>
 
 </section>
