@@ -6,7 +6,7 @@ date: 2026-11-26 12:00:00 +0100
 lang: hu
 permalink: /hu/jegyzetek/muszaki-bizonytalansag-mikor-szabad-tovabblepni-egy-projektben/
 categories: [Műszaki projektvezetés]
-tags: [projektvezetés, műszaki bizonytalanság, célgép, tervezés, döntési kapu, műszaki ellenőrzés]
+tags: [projektvezetés, műszaki bizonytalanság, célgép, gépésztervezés, döntési kapu, műszaki ellenőrzés]
 comments: false
 toc: true
 ---

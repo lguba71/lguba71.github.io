@@ -6,7 +6,7 @@ date: 2026-03-28 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/mikor-erdemes-kulso-gepesztervezot-bevonni-egy-celgep-projektbe/
 categories: [Mérnöki szolgáltatások]
-tags: [gépésztervezés, célgép, CAD, gyártási rajzok, külső mérnöki kapacitás]
+tags: [gépésztervezés, célgép, CAD, gyártási rajz, külső mérnöki kapacitás]
 comments: false
 toc: true
 ---

@@ -6,7 +6,7 @@ date: 2026-06-27 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/retrofit-gepeszeti-modositas-miert-nehezebb-mint-uj-gepet-tervezni/
 categories: [Ipari automatizálás]
-tags: [retrofit, gépészeti módosítás, célgép, CAD, gyártástámogatás, dokumentáció]
+tags: [retrofit, gépészeti módosítás, célgép, CAD, gyártástámogatás, műszaki dokumentáció]
 comments: false
 toc: true
 ---
