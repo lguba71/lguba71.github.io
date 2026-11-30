@@ -83,6 +83,21 @@ permalink: /hu/
 
 </section>
 
+<section id="referenciak" style="margin: 2.5rem 0;">
+
+  <h2>Ipari referenciák</h2>
+
+  <p>
+    Korábbi gépésztervezési és ipari automatizálási projektek válogatott esettanulmányai:
+    forgóasztalos szerelőgépek, kamerás ellenőrzőmodulok és tömítettségvizsgáló állomások.
+  </p>
+
+  <p>
+    <a href="/case-studies/" hreflang="en">Esettanulmányok megtekintése (angol nyelven) →</a>
+  </p>
+
+</section>
+
 <section id="jegyzetek" style="margin: 2.5rem 0;">
 
   <h2>Magyar szakmai jegyzetek</h2>
