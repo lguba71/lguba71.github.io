@@ -83,7 +83,7 @@
       {% for item in site.data.beyond_engineering %}
         {% if item.url and item.url != empty %}
           <li class="text-truncate lh-lg">
-            <a href="{{ item.url }}"{% unless item.url contains site.url or item.url contains site.github.hostname %} target="_blank" rel="noopener noreferrer"{% endunless %}>{{ item.title }}</a>
+            <a href="{{ item.url }}"{% if item.url == "https://lguba71.github.io/TravelNotes/" %} target="_blank" rel="noopener noreferrer"{% else %}{% unless item.url contains site.url or item.url contains site.github.hostname %} target="_blank" rel="noopener noreferrer"{% endunless %}{% endif %}>{{ item.title }}</a>
           </li>
         {% endif %}
       {% endfor %}
