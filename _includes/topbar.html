@@ -1,4 +1,8 @@
 <!-- The Top Bar -->
+<style>
+  #topbar:has(#search-cancel:not(.d-none)):has(#search.d-flex) #language-switch { display: none !important; }
+  #topbar #breadcrumb { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+</style>
 
 {% assign is_hu_page = false %}
 {% assign page_prefix = page.url | slice: 0, 4 %}
@@ -14,7 +18,7 @@
     <nav id="breadcrumb" aria-label="Breadcrumb">
       {% assign paths = page.url | split: '/' %}
 
-      {% if paths.size == 0 or page.layout == 'home' %}
+      {% if page.url == '/' or page.url == '/hu/' or paths.size == 0 or page.layout == 'home' %}
         <!-- index page -->
         {% if is_hu_page %}
           <span>Kezdőlap</span>
@@ -26,7 +30,7 @@
         {% for item in paths %}
           {% if forloop.first %}
             <span>
-              <a href="{{ '/' | relative_url }}">
+              <a href="{% if is_hu_page %}{{ '/hu/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
                 {%- if is_hu_page -%}
                   Kezdőlap
                 {%- else -%}
@@ -58,7 +62,7 @@
       <i class="fas fa-bars fa-fw"></i>
     </button>
 
-    <div id="topbar-title">
+    <div id="topbar-title" style="min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">
       {% if page.url == '/hu/' %}
         Kezdőlap
       {% elsif page.url == '/' %}
@@ -72,6 +76,11 @@
         {{- site.data.locales[include.lang].layout[page.layout] | default: page.layout | capitalize -}}
       {% endif %}
     </div>
+
+    <nav id="language-switch" aria-label="{% if is_hu_page %}Nyelvválasztás{% else %}Language selection{% endif %}" style="display: flex; flex: 0 0 auto; align-items: center; gap: 4px; margin-inline-start: auto; margin-inline-end: 8px; white-space: nowrap;">
+      <a href="{{ '/' | relative_url }}" lang="en" hreflang="en" aria-label="English"{% unless is_hu_page %} aria-current="true"{% endunless %} style="display: inline-block; padding: 3px 6px; border: 1px solid #D8E4EA; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-decoration: none; {% if is_hu_page %}color: #23425F; background: #fff;{% else %}color: #fff; background: #23425F;{% endif %}">EN</a>
+      <a href="{{ '/hu/' | relative_url }}" lang="hu" hreflang="hu" aria-label="Magyar"{% if is_hu_page %} aria-current="true"{% endif %} style="display: inline-block; padding: 3px 6px; border: 1px solid #D8E4EA; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-decoration: none; {% if is_hu_page %}color: #fff; background: #23425F;{% else %}color: #23425F; background: #fff;{% endif %}">HU</a>
+    </nav>
 
     <button type="button" id="search-trigger" class="btn btn-link" aria-label="Search">
       <i class="fas fa-search fa-fw"></i>
