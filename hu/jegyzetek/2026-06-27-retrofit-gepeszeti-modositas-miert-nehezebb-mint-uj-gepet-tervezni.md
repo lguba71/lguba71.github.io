@@ -5,7 +5,7 @@ description: "Miért kockázatosabb egy meglévő gép, készülék vagy gépegy
 date: 2026-06-27 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/retrofit-gepeszeti-modositas-miert-nehezebb-mint-uj-gepet-tervezni/
-categories: [Magyar szakmai jegyzetek]
+categories: [Ipari automatizálás]
 tags: [retrofit, gépészeti módosítás, célgép, CAD, gyártástámogatás, dokumentáció]
 comments: false
 toc: true

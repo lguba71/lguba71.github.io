@@ -5,7 +5,7 @@ description: "Mit érdemes ellenőrizni, mielőtt egy célgép-, készülék- va
 date: 2026-08-19 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/nem-minden-kesesbol-lesz-projektcsuszas/
-categories: [Magyar szakmai jegyzetek]
+categories: [Műszaki projektvezetés]
 tags: [projektvezetés, célgép, készülék, kritikus út, projektcsúszás, változáskezelés]
 comments: false
 toc: true

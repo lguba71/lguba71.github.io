@@ -5,7 +5,7 @@ description: "Hogyan kezeljük a nyitott műszaki kérdéseket, hogy a feltétel
 date: 2026-11-26 12:00:00 +0100
 lang: hu
 permalink: /hu/jegyzetek/muszaki-bizonytalansag-mikor-szabad-tovabblepni-egy-projektben/
-categories: [Magyar szakmai jegyzetek]
+categories: [Műszaki projektvezetés]
 tags: [projektvezetés, műszaki bizonytalanság, célgép, tervezés, döntési kapu, műszaki ellenőrzés]
 comments: false
 toc: true

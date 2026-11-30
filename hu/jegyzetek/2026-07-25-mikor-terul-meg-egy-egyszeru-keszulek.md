@@ -5,7 +5,7 @@ description: "Egy egyszerű készülék, befogó, jig vagy fixture megtérülés
 date: 2026-07-25 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/mikor-terul-meg-egy-egyszeru-keszulek/
-categories: [Magyar szakmai jegyzetek]
+categories: [Gyártástámogatás]
 tags: [készülék, jig, fixture, befogó, gyártástámogatás, DFM, megtérülés]
 comments: false
 toc: true

@@ -5,7 +5,7 @@ description: "Gazdasági és kapacitástervezési szempontok: mikor racionálisa
 date: 2026-04-25 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/kulso-mernoki-kapacitas-mikor-jobb-mint-uj-alkalmazottat-keresni/
-categories: [Magyar szakmai jegyzetek]
+categories: [Mérnöki szolgáltatások]
 tags: [külső mérnöki kapacitás, gépésztervezés, kapacitástervezés, célgép, gyártástámogatás]
 comments: false
 toc: true

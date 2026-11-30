@@ -5,7 +5,7 @@ description: "Régi rajzok, szkennelt PDF-ek, hiányos 2D dokumentációk és me
 date: 2026-05-30 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/mit-lehet-kezdeni-regi-rajzokkal-es-hianyos-muszaki-dokumentacioval/
-categories: [Magyar szakmai jegyzetek]
+categories: [Műszaki dokumentáció]
 tags: [műszaki dokumentáció, régi rajzok, CAD, gyártási rajz, BOM, 3D modellezés]
 comments: false
 toc: true

@@ -5,7 +5,7 @@ description: "Mikor segíthet egy jól lehatárolt külső gépésztervezői kap
 date: 2026-03-28 22:00:00 +0200
 lang: hu
 permalink: /hu/jegyzetek/mikor-erdemes-kulso-gepesztervezot-bevonni-egy-celgep-projektbe/
-categories: [Magyar szakmai jegyzetek]
+categories: [Mérnöki szolgáltatások]
 tags: [gépésztervezés, célgép, CAD, gyártási rajzok, külső mérnöki kapacitás]
 comments: false
 toc: true
