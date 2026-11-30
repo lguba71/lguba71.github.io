@@ -1,0 +1,67 @@
+# Hungarian interface labels for Chirpy
+layout:
+  post: Cikk
+  category: Kategória
+  tag: Címke
+tabs:
+  home: Kezdőlap
+  categories: Kategóriák
+  tags: Címkék
+  archives: Archívum
+  about: Rólam
+  notes: Jegyzetek
+  case-studies: Esettanulmányok
+search:
+  hint: Keresés
+  cancel: Mégse
+  no_results: Nincs találat.
+panel:
+  lastmod: Újdonságok
+  trending_tags: Címkék
+  toc: Tartalomjegyzék
+copyright:
+  license:
+    template: "A cikk a szerző :LICENSE_NAME licence alapján használható fel."
+    name: CC BY 4.0
+    link: https://creativecommons.org/licenses/by/4.0/
+  brief: Egyes jogok fenntartva.
+  verbose: "Eltérő jelölés hiányában az oldal cikkeit a szerző a Creative Commons Nevezd meg! 4.0 nemzetközi licenc alapján teszi közzé."
+meta: "Az oldal a :PLATFORM :THEME témáját használja."
+not_found:
+  statement: A keresett oldal nem található.
+notification:
+  update_found: Új tartalom érhető el.
+  update: Frissítés
+post:
+  written_by: "Szerző:"
+  posted: Közzétéve
+  updated: Frissítve
+  words: szó
+  pageview_measure: megtekintés
+  read_time:
+    unit: perc
+    prompt: olvasás
+  relate_posts: További olvasmányok
+  share: Megosztás
+  button:
+    next: Újabb
+    previous: Régebbi
+    copy_code:
+      succeed: Másolva!
+    share_link:
+      title: Hivatkozás másolása
+      succeed: Hivatkozás másolva!
+df:
+  post:
+    strftime: "%Y.%m.%d."
+    dayjs: "YYYY.MM.DD."
+  archives:
+    strftime: "%m."
+    dayjs: "MM."
+categories:
+  category_measure:
+    singular: kategória
+    plural: kategória
+  post_measure:
+    singular: cikk
+    plural: cikk
