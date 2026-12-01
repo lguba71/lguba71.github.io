@@ -116,31 +116,31 @@ The engineering value of the design was therefore not only the CAD model itself,
 
 The following images show selected visual examples from the rotary table assembly machine project. Sensitive product-specific and customer-specific details are intentionally not described.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
+<div class="case-gallery">
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/rotary-table-overview-cad.png" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-overview-cad.png" alt="Rotary table assembly machine CAD overview" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/rotary-table-overview-cad.png" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-overview-cad.png" alt="Rotary table assembly machine CAD overview">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       CAD overview of the rotary table assembly machine concept.
     </figcaption>
   </figure>
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/rotary-table-detail-cad.png" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-detail-cad.png" alt="Rotary table assembly machine CAD detail" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/rotary-table-detail-cad.png" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-detail-cad.png" alt="Rotary table assembly machine CAD detail">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       CAD detail showing part of the mechanical station layout.
     </figcaption>
   </figure>
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/rotary-table-built-machine.png" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-built-machine.png" alt="Built rotary table assembly machine" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/rotary-table-built-machine.png" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-built-machine.png" alt="Built rotary table assembly machine">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       Built machine example, shown as visual project evidence.
     </figcaption>
   </figure>
@@ -221,31 +221,31 @@ A well-integrated inspection module can improve process reliability by detecting
 
 The following images show selected visual examples from the vision inspection module project. Sensitive product-specific and customer-specific details are intentionally not described.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; align-items: start; margin: 2rem 0;">
+<div class="case-gallery">
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.jpg" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.jpg" alt="Vision inspection module CAD overview" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.jpg" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.jpg" alt="Vision inspection module CAD overview">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       CAD overview of the vision inspection module.
     </figcaption>
   </figure>
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.jpg" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.jpg" alt="Vision inspection module CAD layout" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.jpg" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.jpg" alt="Vision inspection module CAD layout">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       CAD layout of the vision inspection module.
     </figcaption>
   </figure>
 
-  <figure style="margin: 0;">
-    <a href="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.jpg" target="_blank">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.jpg" alt="Built vision inspection module" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px;">
+  <figure class="case-gallery-item">
+    <a class="case-gallery-frame" href="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.jpg" target="_blank" rel="noopener noreferrer">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.jpg" alt="Built vision inspection module">
     </a>
-    <figcaption style="text-align: center; font-size: 0.9rem; margin-top: 0.5rem;">
+    <figcaption>
       Built vision inspection module, shown as visual project evidence.
     </figcaption>
   </figure>
