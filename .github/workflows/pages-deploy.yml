@@ -56,6 +56,27 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
+      - name: Verify tolerance article social metadata
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class Meta(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.images = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'meta' and a.get('property') == 'og:image':
+                      self.images.append(a.get('content'))
+          parser = Meta()
+          parser.feed(Path('_site/posts/tolerance-choices-are-design-decisions/index.html').read_text(encoding='utf-8'))
+          expected = 'https://lguba71.github.io/assets/img/social/assets__img__posts__tolerance-choices-are-design-decisions.webp.jpg'
+          assert parser.images == [expected], parser.images
+          assert Path('_site/assets/img/social/assets__img__posts__tolerance-choices-are-design-decisions.webp.jpg').is_file()
+          print('Verified:', expected)
+          PY
+
       # Validate generated HTML and internal links before deployment.
       - name: Test site
         run: |

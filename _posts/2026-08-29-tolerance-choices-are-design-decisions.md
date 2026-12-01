@@ -1,5 +1,8 @@
 ---
 title: Tolerance Choices Are Design Decisions
+description: "Tolerance choices affect manufacturing cost, inspection, assembly and reliability. Learn why functional requirements should determine dimensional precision."
+image: /assets/img/social/assets__img__posts__tolerance-choices-are-design-decisions.webp.jpg
+seo_image_only: true
 categories: [Engineering, Design]
 tags: [mechanical-design, tolerances, manufacturing]
 ---
