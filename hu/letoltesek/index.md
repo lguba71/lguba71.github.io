@@ -39,7 +39,7 @@ permalink: /hu/letoltesek/
     </p>
 
     <p>
-      <img src="/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-cikk-kep.png"
+      <img src="/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-cikk-kep.webp"
            alt="Műszaki bizonytalanság vizsgálólap – négyoldalas munkalap"
            loading="lazy"
            style="width: 100%; max-width: 640px; height: auto; border-radius: 8px; border: 1px solid #D8E4EA;">
@@ -50,7 +50,7 @@ permalink: /hu/letoltesek/
         PDF letöltése
       </a>
       ·
-      <a href="/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-elonezet.png">
+      <a href="/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-elonezet.webp">
         Négyoldalas előnézet
       </a>
       ·
