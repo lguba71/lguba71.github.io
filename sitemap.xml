@@ -5,22 +5,19 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% assign pages = site.pages | where_exp: "item", "item.sitemap != false" %}
-  {% for page in pages %}
-    {% assign url = page.url | default: '' %}
-    {% unless url == '' or url == '/sitemap.xml' or url == '/robots.txt' or url == '/404.html' or url contains '.' or url contains 'google' %}
+  {% assign entries = site.posts | concat: site.tabs | concat: site.pages %}
+  {% assign seen = '' | split: ',' %}
+  {% for entry in entries %}
+    {% assign url = entry.url | default: '' %}
+    {% unless entry.sitemap == false or url == '' or url contains '.' or url contains 'google' %}
+      {% assign absolute = url | absolute_url %}
+      {% unless seen contains absolute %}
   <url>
-    <loc>{{ page.url | absolute_url | xml_escape }}</loc>
-    {% if page.date %}<lastmod>{{ page.date | date_to_xmlschema }}</lastmod>{% endif %}
+    <loc>{{ absolute | xml_escape }}</loc>
+    {% if entry.date %}<lastmod>{{ entry.date | date_to_xmlschema }}</lastmod>{% endif %}
   </url>
+        {% assign seen = seen | push: absolute %}
+      {% endunless %}
     {% endunless %}
   {% endfor %}
-
-  {% for post in site.posts %}
-  <url>
-    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-  </url>
-  {% endfor %}
-
 </urlset>
