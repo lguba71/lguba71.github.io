@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Címkék"
-description: "Szakmai jegyzetek címkék szerint rendezve."
+description: "Magyar mérnöki szakmai jegyzetek címkék szerint: CAD-modellezés, készüléktervezés, DFM, gyártási rajzok, célgépek és műszaki projektvezetés."
 lang: hu
 permalink: /hu/cimkek/
 ---

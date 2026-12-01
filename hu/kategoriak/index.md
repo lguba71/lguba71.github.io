@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Kategóriák"
-description: "Szakmai jegyzetek témakörök szerint rendezve."
+description: "Gépésztervezési szakmai jegyzetek témakörök szerint: gyártástámogatás, ipari automatizálás, mérnöki szolgáltatások, műszaki dokumentáció és projektvezetés."
 lang: hu
 permalink: /hu/kategoriak/
 ---
