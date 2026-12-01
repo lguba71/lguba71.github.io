@@ -28,23 +28,17 @@ Jekyll::Hooks.register [:posts, :pages], :post_render do |doc|
   next unless image && doc.output
 
   base = doc.site.config['url'].to_s.sub(%r{/+$}, '') + doc.site.config['baseurl'].to_s.sub(%r{/+$}, '')
-  url = base + image
+  fallback = base + doc.site.config['social_preview_image'].to_s
+  next if fallback == base
 
-  # Normalize existing social image metadata, including unquoted compressed HTML.
-  # Never change page.image or the visible article.
+  # Replace only the existing fallback metadata, never the visible article.
   doc.output = doc.output.sub(%r{<head\b[^>]*>.*?</head>}mi) do |head|
-    head = head.gsub(/<meta\b[^>]*>/i) do |tag|
-      key = tag[/\b(?:property|name)\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i, 0]
-      if key && key.match?(/=\s*["']?(?:og:image(?::(?:url|secure_url|width|height|type|alt))?|twitter:image(?::alt)?)["']?\z/i)
-        ''
+    head.gsub(/<meta\b[^>]*>/i) do |tag|
+      if tag.match?(/\b(?:property|name)\s*=\s*(?:"(?:og:image|twitter:image)"|'(?:og:image|twitter:image)'|(?:og:image|twitter:image)(?=\s|\/?>))/i)
+        tag.sub(/\bcontent\s*=\s*(?:"#{Regexp.escape(fallback)}"|'#{Regexp.escape(fallback)}'|#{Regexp.escape(fallback)}(?=\s|\/?>))/) { "content=\"#{base}#{image}\"" }
       else
         tag
       end
     end
-    tags = %(<meta property="og:image" content="#{url}"><meta name="twitter:image" content="#{url}">)
-    if image.end_with?('.webp.jpg')
-      tags += %(<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">)
-    end
-    head.sub(/<\/head>/i) { tags + '</head>' }
   end
 end
