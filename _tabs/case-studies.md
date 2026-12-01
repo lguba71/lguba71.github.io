@@ -120,7 +120,7 @@ The following images show selected visual examples from the rotary table assembl
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-overview-cad.webp" alt="Rotary table assembly machine CAD overview">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-overview-cad.webp" alt="Rotary table assembly machine CAD overview" width="1092" height="720">
     </div>
     <figcaption>
       CAD overview of the rotary table assembly machine concept.
@@ -129,7 +129,7 @@ The following images show selected visual examples from the rotary table assembl
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-detail-cad.webp" alt="Rotary table assembly machine CAD detail">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-detail-cad.webp" alt="Rotary table assembly machine CAD detail" width="1170" height="720">
     </div>
     <figcaption>
       CAD detail showing part of the mechanical station layout.
@@ -138,7 +138,7 @@ The following images show selected visual examples from the rotary table assembl
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/rotary-table-built-machine.webp" alt="Built rotary table assembly machine">
+      <img src="/assets/img/projects/industrial-automation/rotary-table-built-machine.webp" alt="Built rotary table assembly machine" width="1280" height="720">
     </div>
     <figcaption>
       Built machine example, shown as visual project evidence.
@@ -225,7 +225,7 @@ The following images show selected visual examples from the vision inspection mo
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.webp" alt="Vision inspection module CAD overview">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-overview-cad.webp" alt="Vision inspection module CAD overview" width="1179" height="768">
     </div>
     <figcaption>
       CAD overview of the vision inspection module.
@@ -234,7 +234,7 @@ The following images show selected visual examples from the vision inspection mo
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.webp" alt="Vision inspection module CAD layout">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-layout-cad.webp" alt="Vision inspection module CAD layout" width="1290" height="768">
     </div>
     <figcaption>
       CAD layout of the vision inspection module.
@@ -243,7 +243,7 @@ The following images show selected visual examples from the vision inspection mo
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.webp" alt="Built vision inspection module">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.webp" alt="Built vision inspection module" width="1365" height="768">
     </div>
     <figcaption>
       Built vision inspection module, shown as visual project evidence.
