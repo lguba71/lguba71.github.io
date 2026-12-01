@@ -21,7 +21,7 @@ Vagy van egy gépegység, amely működik, de senki sem tudja pontosan, melyik v
 
 Ez elsőre csak dokumentációs problémának tűnik. A gyakorlatban viszont gyártási, beszerzési, karbantartási és módosítási kockázat is lehet.
 
-![Régi dokumentációból használható műszaki alap](/hu/eszkozok/kepek/jegyzetek/regi-dokumentaciobol-hasznalhato-muszaki-alap.webp)
+![Régi dokumentációból használható műszaki alap](/hu/eszkozok/kepek/jegyzetek/regi-dokumentaciobol-hasznalhato-muszaki-alap.webp){: width="1491" height="1055" }
 
 ## Miért probléma a hiányos dokumentáció?
 
@@ -172,7 +172,7 @@ Egyszerű rajzfrissítés elég lehet, ha:
 
 Minél jobb a kiindulási adat, annál gyorsabb és pontosabb lehet a dokumentáció rendezése.
 
-![Kiindulási állapot felmérése](/hu/eszkozok/kepek/jegyzetek/kiindulasi-allapot-felmerese.webp)
+![Kiindulási állapot felmérése](/hu/eszkozok/kepek/jegyzetek/kiindulasi-allapot-felmerese.webp){: width="1491" height="1055" }
 
 Hasznos kiindulási anyagok:
 
@@ -205,7 +205,7 @@ A valódi cél az, hogy legyen egy használható műszaki alap:
 - szereléshez,
 - és későbbi döntésekhez.
 
-![Célok, akciók és átvétel](/hu/eszkozok/kepek/jegyzetek/celok-akciok-es-atvetel.webp)
+![Célok, akciók és átvétel](/hu/eszkozok/kepek/jegyzetek/celok-akciok-es-atvetel.webp){: width="1491" height="1055" }
 
 Egy jól rendezett dokumentáció csökkenti a bizonytalanságot. Kevesebb lesz a feltételezés, kevesebb a félreértés, és könnyebb lesz bevonni gyártót, beszállítót vagy külső mérnöki kapacitást.
 

@@ -13,7 +13,7 @@ toc: true
 
 *Hogyan kezeljük a nyitott műszaki kérdéseket, mielőtt egy hibás feltételezésből költséges konstrukciómódosítás lesz?*
 
-![A GUBA-HU-PM-02 műszaki bizonytalanság vizsgálólap előnézete](/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-cikk-kep.webp)
+![A GUBA-HU-PM-02 műszaki bizonytalanság vizsgálólap előnézete](/hu/eszkozok/kepek/jegyzetek/GUBA-HU-PM-02-muszaki-bizonytalansag-vizsgalolap-cikk-kep.webp){: width="1600" height="900" }
 
 Egy célgép- vagy automatizálási projektben ritkán ismerünk minden műszaki részletet már a tervezés kezdetén. Nem biztos, hogy pontosan ismerjük a dinamikus terheléseket. Nem tudjuk, hogy egy megfogó megfelelően működik-e olajos alkatrészekkel. Kérdéses lehet egy beszállító gyártási képessége, egy szerkezeti elem merevsége vagy több részegység együttes működése. Ezek önmagukban nem feltétlenül jelentenek problémát. A mérnöki tervezés természetes részei. A nehézség akkor kezdődik, amikor a projekt halad előre, a nyitott kérdések viszont megválaszolatlanok maradnak.
 

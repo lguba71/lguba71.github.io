@@ -28,7 +28,7 @@ Hanem az, hogy:
 
 **mikor térül meg egy egyszerű készülék?**
 
-![Készülék megtérülési vizsgálólap előnézete](/hu/eszkozok/kepek/jegyzetek/keszulek-megterulesi-vizsgalolap.webp)
+![Készülék megtérülési vizsgálólap előnézete](/hu/eszkozok/kepek/jegyzetek/keszulek-megterulesi-vizsgalolap.webp){: width="1200" height="675" }
 
 *A témához készült letölthető vizsgálólap a cikk végén, illetve a [Letöltések](/hu/letoltesek/) oldalon érhető el.*
 
