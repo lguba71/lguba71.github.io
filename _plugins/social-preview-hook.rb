@@ -14,7 +14,13 @@ Jekyll::Hooks.register [:posts, :pages], :pre_render do |doc|
     file = File.expand_path(path.delete_prefix('/'), root)
     file.start_with?(root + File::SEPARATOR) && File.file?(file)
   end
-  doc.data['resolved_social_image'] = image if image
+  if image
+    if image.match?(/\.webp\z/i)
+      preview = '/assets/img/social/' + image.delete_prefix('/').gsub('/', '__') + '.jpg'
+      image = File.file?(File.join(root, preview.delete_prefix('/'))) ? preview : nil
+    end
+    doc.data['resolved_social_image'] = image if image
+  end
 end
 
 Jekyll::Hooks.register [:posts, :pages], :post_render do |doc|
@@ -28,8 +34,8 @@ Jekyll::Hooks.register [:posts, :pages], :post_render do |doc|
   # Replace only the existing fallback metadata, never the visible article.
   doc.output = doc.output.sub(%r{<head\b[^>]*>.*?</head>}mi) do |head|
     head.gsub(/<meta\b[^>]*>/i) do |tag|
-      if tag.match?(/\b(?:property|name)=["'](?:og:image|twitter:image)["']/i)
-        tag.sub(/(\bcontent=["'])#{Regexp.escape(fallback)}(["'])/) { "#{$1}#{base}#{image}#{$2}" }
+      if tag.match?(/\b(?:property|name)\s*=\s*(?:"(?:og:image|twitter:image)"|'(?:og:image|twitter:image)'|(?:og:image|twitter:image)(?=\s|\/?>))/i)
+        tag.sub(/\bcontent\s*=\s*(?:"#{Regexp.escape(fallback)}"|'#{Regexp.escape(fallback)}'|#{Regexp.escape(fallback)}(?=\s|\/?>))/) { "content=\"#{base}#{image}\"" }
       else
         tag
       end
