@@ -42,7 +42,7 @@ The important question is not whether a tolerance is tight or loose.
 
 The important question is whether it matches the function.
 
-![Tolerance choices are design decisions](/assets/img/posts/tolerance-choices-are-design-decisions.webp)
+![Tolerance choices are design decisions](/assets/img/posts/tolerance-choices-are-design-decisions.webp){: width="1536" height="1024" }
 
 Before defining a tolerance, I like to ask:
 

@@ -16,7 +16,7 @@ But a useful CAD model has to do more than represent geometry.
 
 It has to support manufacturing, assembly, inspection, communication, and future modification.
 
-![A CAD model is not finished when it looks complete](/assets/img/posts/cad-model-not-finished-when-it-looks-complete.webp)
+![A CAD model is not finished when it looks complete](/assets/img/posts/cad-model-not-finished-when-it-looks-complete.webp){: width="1536" height="1024" }
 
 A model is not truly finished if important features are hard to understand.
 

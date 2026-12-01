@@ -10,7 +10,7 @@ In CAD, it may look clever, compact, or highly optimized.
 
 But in manufacturing and maintenance, unnecessary complexity creates hidden cost.
 
-![Hidden cost of overcomplicated machine parts](/assets/img/posts/hidden-cost-overcomplicated-machine-parts.webp)
+![Hidden cost of overcomplicated machine parts](/assets/img/posts/hidden-cost-overcomplicated-machine-parts.webp){: width="1672" height="941" }
 
 It can increase:
 

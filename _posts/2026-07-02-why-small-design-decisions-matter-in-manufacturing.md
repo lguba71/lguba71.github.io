@@ -31,7 +31,7 @@ This is why manufacturing-focused mechanical design is not only about the main c
 
 It is also about the small decisions that reduce friction later in the process.
 
-![Small design decisions can have large manufacturing effects](/assets/img/posts/small-design-decisions-manufacturing-effects.webp)
+![Small design decisions can have large manufacturing effects](/assets/img/posts/small-design-decisions-manufacturing-effects.webp){: width="1536" height="1024" }
 
 Before finalizing a design, I like to check:
 

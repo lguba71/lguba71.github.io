@@ -10,7 +10,7 @@ It also has to be designed for assembly.
 
 Assembly problems often appear late, but their causes are usually created early in the design process.
 
-![Design for assembly starts before the drawing](/assets/img/posts/design-for-assembly-starts-before-the-drawing.webp)
+![Design for assembly starts before the drawing](/assets/img/posts/design-for-assembly-starts-before-the-drawing.webp){: width="1536" height="1024" }
 
 Typical issues include:
 
