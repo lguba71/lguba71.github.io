@@ -243,7 +243,7 @@ The following images show selected visual examples from the vision inspection mo
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.jpg" alt="Built vision inspection module">
+      <img src="/assets/img/projects/industrial-automation/vision-inspection-module-built-machine.webp" alt="Built vision inspection module">
     </div>
     <figcaption>
       Built vision inspection module, shown as visual project evidence.
