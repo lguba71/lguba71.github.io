@@ -40,7 +40,7 @@ This is why useful CAD models are not only clean geometries.
 
 They should also preserve the logic behind the design.
 
-![Clear design intent in mechanical design](/assets/img/posts/clear-design-intent-mechanical-design.png)
+![Clear design intent in mechanical design](/assets/img/posts/clear-design-intent-mechanical-design.webp)
 
 Before finalizing a model, I like to check:
 

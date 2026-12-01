@@ -14,7 +14,7 @@ But there is one important skill that connects them:
 
 observation.
 
-![What photography teaches about engineering observation](/assets/img/posts/photography-engineering-observation.png)
+![What photography teaches about engineering observation](/assets/img/posts/photography-engineering-observation.webp)
 
 A good photo usually starts before pressing the shutter button.
 

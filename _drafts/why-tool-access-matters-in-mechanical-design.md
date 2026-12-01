@@ -40,7 +40,7 @@ It can make inspection less reliable.
 
 It can turn a simple maintenance task into a frustrating operation.
 
-![Why tool access matters in mechanical design](/assets/img/posts/why-tool-access-matters-in-mechanical-design.png)
+![Why tool access matters in mechanical design](/assets/img/posts/why-tool-access-matters-in-mechanical-design.webp)
 
 Before finalizing a design, I like to check:
 

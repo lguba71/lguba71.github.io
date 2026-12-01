@@ -26,7 +26,7 @@ Which option is simpler and cheaper in the short term?
 
 Which option is more economical over the full life of the process?
 
-![Start with the process, not the machine](/assets/img/posts/start-with-the-process-not-the-machine.png)
+![Start with the process, not the machine](/assets/img/posts/start-with-the-process-not-the-machine.webp)
 
 These questions come before the CAD model.
 
