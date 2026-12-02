@@ -45,12 +45,6 @@ jobs:
           ruby-version: 3.4
           bundler-cache: true
 
-      - name: Generate social preview JPEGs
-        run: |
-          python3 -m venv "$RUNNER_TEMP/social-preview-venv"
-          "$RUNNER_TEMP/social-preview-venv/bin/python" -m pip install --disable-pip-version-check Pillow==11.3.0
-          "$RUNNER_TEMP/social-preview-venv/bin/python" tools/generate-social-previews.py
-
       - name: Build site
         run: bundle exec jekyll b -d "_site"
         env:
@@ -71,9 +65,9 @@ jobs:
                       self.images.append(a.get('content'))
           parser = Meta()
           parser.feed(Path('_site/posts/tolerance-choices-are-design-decisions/index.html').read_text(encoding='utf-8'))
-          expected = 'https://lguba71.github.io/assets/img/social/assets__img__posts__tolerance-choices-are-design-decisions.webp.jpg'
+          expected = 'https://lguba71.github.io/assets/img/posts/tolerance-choices-are-design-decisions.webp'
           assert parser.images == [expected], parser.images
-          assert Path('_site/assets/img/social/assets__img__posts__tolerance-choices-are-design-decisions.webp.jpg').is_file()
+          assert Path('_site/assets/img/posts/tolerance-choices-are-design-decisions.webp').is_file()
           print('Verified:', expected)
           PY
 

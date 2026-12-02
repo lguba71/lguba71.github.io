@@ -17,12 +17,6 @@ jobs:
         with:
           ruby-version: '3.4'
           bundler-cache: true
-      - name: Generate social preview JPEGs
-        run: |
-          python3 -m venv "$RUNNER_TEMP/social-preview-venv"
-          "$RUNNER_TEMP/social-preview-venv/bin/python" -m pip install --disable-pip-version-check Pillow==11.3.0
-          "$RUNNER_TEMP/social-preview-venv/bin/python" tools/generate-social-previews.py
-
       - name: Build site without deployment
         run: bundle exec jekyll b -d _site
         env:
