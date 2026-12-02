@@ -26,7 +26,12 @@ layout: compress
         <div class="row flex-grow-1">
           <main aria-label="Main Content" class="col-12 col-lg-11 col-xl-9 px-md-4">
             {% if layout.layout == 'default' %}
-              {% include refactor-content.html content=content lang=lang %}
+              {% capture accessible_content %}{% include refactor-content.html content=content lang=lang %}{% endcapture %}
+              {% if lang == 'hu' %}
+                {{ accessible_content | replace: 'class="anchor text-muted"', 'class="anchor text-muted" aria-label="Hivatkozás erre a szakaszra"' }}
+              {% else %}
+                {{ accessible_content | replace: 'class="anchor text-muted"', 'class="anchor text-muted" aria-label="Link to this section"' }}
+              {% endif %}
             {% else %}
               {{ content }}
             {% endif %}
