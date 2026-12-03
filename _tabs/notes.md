@@ -12,11 +12,11 @@ These notes started as blog-style posts, but their purpose is to support the eng
 
 ## Published notes
 
+- [When Should a Manual Process Be Automated?](/posts/when-should-a-manual-process-be-automated/)
 - [Why Small Automation Improvements Can Matter](/posts/why-small-automation-improvements-can-matter/)
 - [Designing Around Existing Machines Is a Different Engineering Problem](/posts/designing-around-existing-machines-is-a-different-engineering-problem/)
 - [Why Retrofit Projects Are Often More Complex Than New Designs](/posts/why-retrofit-projects-are-often-more-complex-than-new-designs/)
 - [Why Early Engineering Mistakes Matter](/posts/why-early-engineering-mistakes-matter/)
-- [Tolerance Choices Are Design Decisions](/posts/tolerance-choices-are-design-decisions/)
 
 ## Planned topics
 
