@@ -106,6 +106,20 @@ permalink: /hu/
 
   <div style="border: 1px solid #E3E8ED; border-radius: 14px; padding: 1.25rem; background: #ffffff; margin-top: 1rem;">
     <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6B7A; margin-bottom: 0.35rem;">
+      2026.12.09 · Inventor / CAD automatizálás
+    </p>
+    <h3 style="margin-top: 0;">
+      <a href="/hu/jegyzetek/konstrukciok-ujrahasznositasa-autodesk-inventorban/">
+        Konstrukciók újra hasznosítása Autodesk Inventorban – egy másik munkafolyamat
+      </a>
+    </h3>
+    <p>
+      Meglévő konstrukciók célzott újrahasznosítása három Inventor iLogic-segédprogrammal, képes bemutatóval és ingyenes letöltésekkel.
+    </p>
+  </div>
+
+  <div style="border: 1px solid #E3E8ED; border-radius: 14px; padding: 1.25rem; background: #ffffff; margin-top: 1rem;">
+    <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6B7A; margin-bottom: 0.35rem;">
       2026.11.26 · Műszaki projektvezetés
     </p>
     <h3 style="margin-top: 0;">
@@ -164,20 +178,7 @@ permalink: /hu/
     </p>
   </div>
 
-  <div style="border: 1px solid #E3E8ED; border-radius: 14px; padding: 1.25rem; background: #ffffff; margin-top: 1rem;">
-    <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6B7A; margin-bottom: 0.35rem;">
-      2026.05.30 · Dokumentáció rendezése
-    </p>
-    <h3 style="margin-top: 0;">
-      <a href="/hu/jegyzetek/mit-lehet-kezdeni-regi-rajzokkal-es-hianyos-muszaki-dokumentacioval/">
-        Mit lehet kezdeni régi rajzokkal és hiányos műszaki dokumentációval?
-      </a>
-    </h3>
-    <p>
-      Régi rajzok, szkennelt PDF-ek, hiányos 2D dokumentációk és meglévő alkatrészek
-      feldolgozása használható CAD-modellé, gyártási rajzzá és műszaki alappá.
-    </p>
-  </div>
+
 
   <p style="margin-top: 1rem;">
     <a href="/hu/jegyzetek/">Összes magyar jegyzet</a>

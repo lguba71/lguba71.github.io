@@ -59,21 +59,21 @@ Ez tudatos döntés. Az új konstrukció már rendelkezik saját főösszeállí
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-01-uj-osszeallitas-neve.webp" alt="Új főösszeállítás nevének megadása a SimpleSaveAsDesign programban." width="922" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-01-uj-osszeallitas-neve.png" alt="Új főösszeállítás nevének megadása a SimpleSaveAsDesign programban." width="922" height="675" loading="lazy">
     </div>
     <figcaption>Új főösszeállítás nevének megadása a SimpleSaveAsDesign programban.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-02-sikeres-masolas.webp" alt="A főösszeállítás és a kapcsolódó rajz másolásának visszaigazolása." width="921" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-02-sikeres-masolas.png" alt="A főösszeállítás és a kapcsolódó rajz másolásának visszaigazolása." width="921" height="675" loading="lazy">
     </div>
     <figcaption>A főösszeállítás és a kapcsolódó rajz másolásának visszaigazolása.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-03-rajzreferencia.webp" alt="A másolt rajz modellreferenciájának ellenőrzése Inventorban." width="920" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplesaveasdesign-03-rajzreferencia.png" alt="A másolt rajz modellreferenciájának ellenőrzése Inventorban." width="920" height="675" loading="lazy">
     </div>
     <figcaption>A másolt rajz modellreferenciájának ellenőrzése Inventorban.</figcaption>
   </figure>
@@ -102,21 +102,21 @@ Ugyanakkor a program nem végez teljes, rekurzív összeállítás-másolást. H
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-01-uj-komponensnev.webp" alt="Az új komponens fájlnevének megadása." width="919" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-01-uj-komponensnev.png" alt="Az új komponens fájlnevének megadása." width="919" height="675" loading="lazy">
     </div>
     <figcaption>Az új komponens fájlnevének megadása.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-02-masolas-eredmeny.webp" alt="A másolt modell és rajz fájlútvonalainak visszaigazolása." width="925" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-02-masolas-eredmeny.png" alt="A másolt modell és rajz fájlútvonalainak visszaigazolása." width="925" height="675" loading="lazy">
     </div>
     <figcaption>A másolt modell és rajz fájlútvonalainak visszaigazolása.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-03-uj-komponens-osszeallitas.webp" alt="A különválasztott komponens az Inventor-összeállításban." width="925" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplecopydesign-03-uj-komponens-osszeallitas.png" alt="A különválasztott komponens az Inventor-összeállításban." width="925" height="675" loading="lazy">
     </div>
     <figcaption>A különválasztott komponens az Inventor-összeállításban.</figcaption>
   </figure>
@@ -137,21 +137,21 @@ A jelenlegi v1.0.0 változat egyetlen közvetlenül elhelyezett komponens-előfo
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-01-cserelendo-komponens.webp" alt="A cserélendő komponens-előfordulás kijelölése." width="922" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-01-cserelendo-komponens.png" alt="A cserélendő komponens-előfordulás kijelölése." width="922" height="675" loading="lazy">
     </div>
     <figcaption>A cserélendő komponens-előfordulás kijelölése.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-02-cserekomponens.webp" alt="A helyettesítő komponens kiválasztása a SimpleReplaceDesign ablakban." width="921" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-02-cserekomponens.png" alt="A helyettesítő komponens kiválasztása a SimpleReplaceDesign ablakban." width="921" height="675" loading="lazy">
     </div>
     <figcaption>A helyettesítő komponens kiválasztása a SimpleReplaceDesign ablakban.</figcaption>
   </figure>
 
   <figure class="case-gallery-item">
     <div class="case-gallery-frame">
-      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-03-csere-utani-allapot.webp" alt="Az összeállítás állapota a komponenscsere után." width="922" height="675" loading="lazy">
+      <img src="/hu/eszkozok/kepek/jegyzetek/inventor-konstrukcio-ujrahasznositas/simplereplacedesign-03-csere-utani-allapot.png" alt="Az összeállítás állapota a komponenscsere után." width="922" height="675" loading="lazy">
     </div>
     <figcaption>Az összeállítás állapota a komponenscsere után.</figcaption>
   </figure>
