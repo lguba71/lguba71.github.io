@@ -246,20 +246,20 @@ A lényeg számomra nem az, hogy minden műveletet automatizáljunk. Hanem az, h
 
 **CAD-rendszer a mérnöki döntéshozatalt támogassa, és ne a szoftver munkafolyamata határozza meg, mikor kell meghoznunk egyes konstrukciós döntéseket.**
 
-## Kapcsolódó iLogic-eszközök és letöltések
+<!--## Kapcsolódó iLogic-eszközök és letöltések-->
 
-A cikkben bemutatott három program ingyenesen használható, külső Inventor iLogic-szabályként érhető el. Az első nyilvános, elsősorban Autodesk Inventor 2016 alatt ellenőrzött kiadás letöltései:
+<!--A cikkben bemutatott három program ingyenesen használható, külső Inventor iLogic-szabályként érhető el. Az első nyilvános, elsősorban Autodesk Inventor 2016 alatt ellenőrzött kiadás letöltései:-->
 
-- **[SimpleSaveAsDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleSaveAsDesign.zip)** – főösszeállítás és a kapcsolódó rajz másolása.
-- **[SimpleCopyDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleCopyDesign.zip)** – kiválasztott komponens és rajz másolása, majd egy komponens-előfordulás cseréje.
-- **[SimpleReplaceDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleReplaceDesign.zip)** – már elhelyezett komponensek célzott cseréje.
+<!--- **[SimpleSaveAsDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleSaveAsDesign.zip)** – főösszeállítás és a kapcsolódó rajz másolása.-->
+<!--- **[SimpleCopyDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleCopyDesign.zip)** – kiválasztott komponens és rajz másolása, majd egy komponens-előfordulás cseréje.-->
+<!--- **[SimpleReplaceDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleReplaceDesign.zip)** – már elhelyezett komponensek célzott cseréje.-->
 
-**[MyCadTools – nyilvános szoftverportfólió](https://github.com/lguba71/MyCadTools)** · **[GitHub Releases – verziózott kiadások](https://github.com/lguba71/MyCadTools/releases/tag/inventor-free-2026-12-09)**
+<!--**[MyCadTools – nyilvános szoftverportfólió](https://github.com/lguba71/MyCadTools)** · **[GitHub Releases – verziózott kiadások](https://github.com/lguba71/MyCadTools/releases/tag/inventor-free-2026-12-09)**-->
 
-*Telepítés előtt olvasd el a programhoz tartozó README-fájlt. A szabályokat éles CAD-adatok helyett először mindig másolaton próbáld ki, és ellenőrizd a modellhivatkozásokat, a rajzokat és a szerelési kényszereket.*
+<!--*Telepítés előtt olvasd el a programhoz tartozó README-fájlt. A szabályokat éles CAD-adatok helyett először mindig másolaton próbáld ki, és ellenőrizd a modellhivatkozásokat, a rajzokat és a szerelési kényszereket.*-->
 
-<small>
+<!--<small>
 <strong>Felelősségi nyilatkozat:</strong> A cikkben bemutatott módszerek és iLogic-segédprogramok használata kizárólag a felhasználó saját felelősségére történik. A felhasználó felel az alkalmazás körülményeiért, az adatok biztonsági mentéséért, valamint a létrehozott CAD-modellek, rajzok és fájlhivatkozások ellenőrzéséért. A szerző a programok használatából eredő adatvesztésért, működési hibákért, közvetlen vagy közvetett károkért nem vállal felelősséget.
-</small>
+</small>-->
 
 <!-- Bemutatóvideó: csak a ténylegesen publikált videó URL-jének ellenőrzése után jelenjen meg itt. -->
