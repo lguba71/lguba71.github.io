@@ -254,10 +254,12 @@ A cikkben bemutatott három program ingyenesen használható, külső Inventor i
 - **[SimpleCopyDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleCopyDesign.zip)** – kiválasztott komponens és rajz másolása, majd egy komponens-előfordulás cseréje.
 - **[SimpleReplaceDesign – ZIP letöltés](https://github.com/lguba71/MyCadTools/releases/download/inventor-free-2026-12-09/SimpleReplaceDesign.zip)** – már elhelyezett komponensek célzott cseréje.
 
-A portfólió további ingyenes Inventor-eszközei: [InterferenceInspector](https://github.com/lguba71/MyCadTools/tree/main/ExternalRules/InterferenceInspector) (ütközések vizsgálata) és [ExportInMiddleOfToleranceRange](https://github.com/lguba71/MyCadTools/tree/main/ExternalRules/ExportInMiddleOfToleranceRange) (STEP-export a tűrésmező középértékével). A **PRO fejlesztések** külön, privát kiadási környezetben maradnak; jelenleg nem részei a nyilvános letöltéseknek.
-
-**[MyCadTools – teljes nyilvános szoftverportfólió](https://github.com/lguba71/MyCadTools)** · **[GitHub Releases – verziózott kiadások](https://github.com/lguba71/MyCadTools/releases/tag/inventor-free-2026-12-09)**
+**[MyCadTools – nyilvános szoftverportfólió](https://github.com/lguba71/MyCadTools)** · **[GitHub Releases – verziózott kiadások](https://github.com/lguba71/MyCadTools/releases/tag/inventor-free-2026-12-09)**
 
 *Telepítés előtt olvasd el a programhoz tartozó README-fájlt. A szabályokat éles CAD-adatok helyett először mindig másolaton próbáld ki, és ellenőrizd a modellhivatkozásokat, a rajzokat és a szerelési kényszereket.*
+
+<small>
+<strong>Felelősségi nyilatkozat:</strong> A cikkben bemutatott módszerek és iLogic-segédprogramok használata kizárólag a felhasználó saját felelősségére történik. A felhasználó felel az alkalmazás körülményeiért, az adatok biztonsági mentéséért, valamint a létrehozott CAD-modellek, rajzok és fájlhivatkozások ellenőrzéséért. A szerző a programok használatából eredő adatvesztésért, működési hibákért, közvetlen vagy közvetett károkért nem vállal felelősséget.
+</small>
 
 <!-- Bemutatóvideó: csak a ténylegesen publikált videó URL-jének ellenőrzése után jelenjen meg itt. -->
